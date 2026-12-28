@@ -1,17 +1,41 @@
 # Photo Selector
 
-Pick the best photos from a wedding, birthday or trip without dragging files around. Open a folder, press `Space` on the photos you want, then copy or move them all at once, ready to share with your photographer or friends.
+**Choose your best wedding, trip and event photos, quickly and on your own computer.**
 
-It is a desktop app made with Python and Qt. It works offline, and your photos stay on your computer.
+The wedding was beautiful. Then the photographer sends 2,000 photos and asks which 100 should go in the album. Or you come home from a trip with a full memory card, and everyone is waiting for the good ones.
+
+Photo Selector makes that part easy. Open the folder, go through the photos with the arrow keys, and press `Space` on the ones you love. When you are done, copy them all to a new folder, or copy their file names and send the list to your photographer.
+
+**[Download for Windows](https://github.com/mvrk33/PhotoSelector/releases/latest/download/PhotoSelector.exe)** · [Install with Python](#install) · [How to use it](#use)
+
+It is free, works offline and needs no account. Your photos are never uploaded.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/photo-dark.png">
   <img src="docs/images/photo-light.png" alt="Photo Selector showing a selected mountain sunset with a green border, and a row of thumbnails below it">
 </picture>
 
+## What people can use it for
+
+| Event | What you can do |
+|---|---|
+| **Wedding** | Choose the photos for the album together, then send the photographer the file names |
+| **Trip or holiday** | Pick the best of hundreds of photos and copy them to a folder to share |
+| **Birthday or family party** | Collect the good ones for relatives and friends |
+| **School, sports or work event** | Choose the photos for a report, a poster or a website |
+| **Photography** | Give clients a simple way to choose, or make your own first selection |
+
+### Choosing photos for a wedding album
+
+1. Copy the photos from your photographer to your computer, and open that folder in Photo Selector.
+2. Press `Space` on every photo you like. You can stop at any time: your selection is still there tomorrow.
+3. Press `F` to see only the photos you selected, and take out the ones that are too many. The button at the bottom right shows how many you have.
+4. Press `Enter` and choose **Copy the file names**. Paste them into an email or a message to your photographer.
+
 ## Features
 
 - **Quick to use:** go through a whole folder with the arrow keys and `Space`.
+- **A list for your photographer:** copy the file names of all the photos you selected.
 - **Two views:** one large photo with thumbnails, or a grid of all photos.
 - **Safe:** files that are already in the destination folder are never replaced. A photo with the same name gets a number, like `IMG_1 (2).jpg`.
 - **Remembers your selection:** close the app and go on later.
@@ -62,8 +86,8 @@ You can also open a folder directly: `photo-selector path/to/photos`.
 
 ## Good to know
 
-- The app opens JPG, PNG, GIF, BMP, WebP and TIFF files. It cannot show HEIC or RAW files, and tells you how many it left out.
-- It does not look inside subfolders.
+- The app opens JPG, PNG, GIF, BMP, WebP and TIFF files. It cannot show HEIC files, which many iPhones make, or RAW files. It tells you how many it left out.
+- It does not look inside subfolders. Open each folder on its own.
 - Your selection is saved in your user folder, not next to your photos.
 
 ## Build
@@ -99,4 +123,4 @@ python -m pytest
 
 ## Credits
 
-This is a fork of [ammababoi/PhotoSelector](https://github.com/ammababoi/PhotoSelector). The app uses [Qt for Python](https://doc.qt.io/qtforpython-6/) under the LGPLv3 license. The pictures in the screenshots are computer-made samples.
+This is a fork of [ammababoi/PhotoSelector](https://github.com/ammababoi/PhotoSelector). The app is made with Python and [Qt for Python](https://doc.qt.io/qtforpython-6/), which has the LGPLv3 license. The pictures in the screenshots are computer-made samples.

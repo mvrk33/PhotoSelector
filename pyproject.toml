@@ -5,11 +5,11 @@ build-backend = "hatchling.build"
 [project]
 name = "photo-selector"
 dynamic = ["version"]
-description = "Pick the best photos in a folder, then copy or move them."
+description = "Choose your best wedding, trip and event photos, then copy them or send the list to your photographer."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["PySide6-Essentials>=6.7"]
-keywords = ["photos", "photography", "image-viewer", "desktop"]
+keywords = ["photo-selection", "photo-culling", "wedding-photography", "event-photography", "travel-photos", "photo-organizer", "image-viewer"]
 classifiers = [
     "Environment :: X11 Applications :: Qt",
     "Intended Audience :: End Users/Desktop",
