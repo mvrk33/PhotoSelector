@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "photo-selector"
+dynamic = ["version"]
+description = "Pick the best photos in a folder, then copy or move them."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PySide6-Essentials>=6.7"]
+keywords = ["photos", "photography", "image-viewer", "desktop"]
+classifiers = [
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Viewers",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "pyinstaller>=6.11; sys_platform == 'win32'", "pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/mvrk33/PhotoSelector"
+
+[project.gui-scripts]
+photo-selector = "photo_selector.__main__:main"
+
+[tool.hatch.version]
+path = "src/photo_selector/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/photo_selector"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/packaging", "/PhotoSelector.py", "/build.ps1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
